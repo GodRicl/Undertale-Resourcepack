@@ -1,0 +1,105 @@
+{
+    "entity.player.hurt": {
+        "replace": true,
+        "sounds": [
+            "undertale/snd_hurt1"
+        ]
+    },
+	"entity.player.hurt_drown": {
+        "replace": true,
+        "sounds": [
+            "undertale/snd_hurt1"
+        ]
+    },
+	"entity.player.hurt_freeze": {
+        "replace": true,
+        "sounds": [
+            "undertale/snd_hurt1"
+        ]
+    },
+	"entity.player.hurt_on_fire": {
+        "replace": true,
+        "sounds": [
+            "undertale/snd_hurt1"
+        ]
+    },
+	"entity.player.hurt_sweet_berry_bush": {
+        "replace": true,
+        "sounds": [
+            "undertale/snd_hurt1"
+        ]
+    },
+	"entity.player.levelup": {
+        "replace": true,
+        "sounds": [
+            "undertale/snd_levelup"
+        ]
+    },
+	"entity.player.burp": {
+        "replace": true,
+        "sounds": [
+            "undertale/snd_heal_c"
+        ]
+    },
+	"ui.button.click": {
+        "replace": true,
+        "sounds": [
+            "undertale/snd_select"
+        ]
+    },
+	
+	"music.game": { "replace": true, "sounds": [] },
+	"music.creative": { "replace": true, "sounds": [] },
+	"music.under_water": { "replace": true, "sounds": [] },
+	"music.overworld.badlands": { "replace": true, "sounds": [] },
+	"music.overworld.bamboo_jungle": { "replace": true, "sounds": [] },
+	"music.overworld.cherry_grove": { "replace": true, "sounds": [] },
+	"music.overworld.deep_dark": { "replace": true, "sounds": [] },
+	"music.overworld.desert": { "replace": true, "sounds": [] },
+	"music.overworld.dripstone_caves": { "replace": true, "sounds": [] },
+	"music.overworld.flower_forest": { "replace": true, "sounds": [] },
+	"music.overworld.forest": { "replace": true, "sounds": [] },
+	"music.overworld.frozen_peaks": { "replace": true, "sounds": [] },
+	"music.overworld.grove": { "replace": true, "sounds": [] },
+	"music.overworld.jagged_peaks": { "replace": true, "sounds": [] },
+	"music.overworld.jungle": { "replace": true, "sounds": [] },
+	"music.overworld.lush_caves": { "replace": true, "sounds": [] },
+	"music.overworld.meadow": { "replace": true, "sounds": [] },
+	"music.overworld.old_growth_taiga": { "replace": true, "sounds": [] },
+	"music.overworld.snowy_slopes": { "replace": true, "sounds": [] },
+	"music.overworld.stony_peaks": { "replace": true, "sounds": [] },
+	"music.overworld.swamp": { "replace": true, "sounds": [] },
+	"music.nether.basalt_deltas": { "replace": true, "sounds": [] },
+	"music.nether.crimson_forest": { "replace": true, "sounds": [] },
+	"music.nether.nether_wastes": { "replace": true, "sounds": [] },
+	"music.nether.soul_sand_valley": { "replace": true, "sounds": [] },
+	"music.nether.warped_forest": { "replace": true, "sounds": [] },
+	"music.end": { "replace": true, "sounds": [] },
+	"music.dragon": { "replace": true, "sounds": [] },
+	"music.credits": { "replace": true, "sounds": [] },
+	"music.menu": { "replace": true, "sounds": [] },
+	"undertale.ruins": {
+		"sounds": [
+			{
+				"name": "undertale/mus_ruins",
+				"stream": true
+			}
+		]
+	},
+	"undertale.house_1": {
+		"sounds": [
+			{
+				"name": "undertale/mus_house1",
+				"stream": true
+			}
+		]
+	},
+	"undertale.house_2": {
+		"sounds": [
+			{
+				"name": "undertale/mus_house2",
+				"stream": true
+			}
+		]
+	}
+}
